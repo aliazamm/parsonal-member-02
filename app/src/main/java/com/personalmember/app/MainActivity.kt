@@ -20,7 +20,7 @@ class MainActivity : Activity() {
     private var uploadCallback: ValueCallback<Array<Uri>>? = null
 
     private val homeUrl =
-        "https://script.google.com/macros/s/AKfycbxx-mevRhYyly9P3cS-RbNsL437lPbEuJ2MTWrySfNF3oPoLBlKNyJhVhBI5HmXySEu/exec"
+        "https://docs.google.com/spreadsheets/d/1sOnsygcmssCnHUszXXWbohfI90kR8rZ9PkMYSxraDH8/edit?gid=0#gid=0"
 
     companion object {
         private const val FILE_CHOOSER_REQUEST = 1001
